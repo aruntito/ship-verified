@@ -1,6 +1,6 @@
 # ship-verified
 
-Verify a code release end to end before claiming it shipped. Use for pull request review or merge, branch consolidation, database migrations, coding-agent handovers and production deploys, and to check another agent's "done" report against source, CI and the live system. Covers . For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+Verify a code release end to end before claiming it shipped. Use for pull request review or merge, branch consolidation, database migrations, coding-agent handovers and production deploys, and to check another agent's "done" report against source, CI and the live system. Covers source of truth first; CI on exact head; proven deploy route; live result verified. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
 
 Part of the 99-skill locked kit at [aruntito/skills](https://github.com/aruntito/skills). Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
 
@@ -189,7 +189,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 3. Description length: 492 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 3. Description length: 574 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for ship verified: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
